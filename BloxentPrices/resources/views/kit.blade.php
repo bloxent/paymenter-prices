@@ -1,0 +1,10 @@
+<style>
+.bxp { --ink: var(--gray-950); --soft: var(--gray-600); --box: #fff; --line: var(--gray-200); display: grid; gap: 1rem; color: var(--ink); }
+.dark .bxp { --ink: #fff; --soft: var(--gray-400); --box: var(--gray-900); --line: var(--gray-800); }
+.bxp-box { background: var(--box); border: 1px solid var(--line); border-radius: .75rem; padding: 1.25rem; min-width: 0; } .bxp h2 { font-weight: 600; } .bxp p { color: var(--soft); font-size: .875rem; line-height: 1.5; max-width: 60rem; }
+.bxp-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin-top: 1rem; } .bxp label.f { display: grid; gap: .375rem; font-size: .875rem; font-weight: 500; align-content: start; } .bxp label.t { display: flex; gap: .5rem; align-items: center; font-size: .875rem; min-height: 2rem; }
+.bxp :is(select, input:not([type=checkbox])) { width: 100%; background: var(--box); color: var(--ink); border: 1px solid var(--line); border-radius: .5rem; padding: .5rem .75rem; font-size: .875rem; } .bxp select:not([multiple]) { padding-inline-end: 2.25rem; } .bxp select[multiple] { height: 7rem; background-image: none; }
+.bxp option:checked { background: var(--primary-500) linear-gradient(0deg, var(--primary-500), var(--primary-500)); color: var(--gray-950); border-radius: .3rem; } .bxp input[type=checkbox] { border-radius: .3rem; border: 1px solid var(--gray-400); accent-color: var(--primary-500); color: var(--primary-600); } .bxp .bad { color: var(--danger-600); font-size: .8125rem; font-weight: 400; } .dark .bxp .bad { color: var(--danger-400); }
+.bxp-wide { overflow-x: auto; margin-top: .75rem; } .bxp table { width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; } .bxp th { font-weight: 500; color: var(--soft); } .bxp :is(th, td) { padding: .55rem .75rem; text-align: end; white-space: nowrap; border-bottom: 1px solid var(--line); } .bxp :is(th, td):first-child { text-align: start; padding-inline-start: 0; } .bxp tr:last-child td { border-bottom: 0; } .bxp td s { color: var(--soft); }
+.bxp-row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
+</style>
